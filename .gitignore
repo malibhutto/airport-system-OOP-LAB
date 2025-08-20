@@ -1,0 +1,14 @@
+password.txt
+username.txt
+.vscode/
+*.exe
+*.obj
+*.o
+*.pdb
+*.user
+*.suo
+build/
+out/
+Debug/
+Release/
+
